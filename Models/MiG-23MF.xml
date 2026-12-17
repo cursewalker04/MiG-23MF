@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+    <model>
+        <name>model</name>
+        <path>Aircraft/MiG-23MF/Models/MiG-23.xml</path>
+    </model>
+    <model>
+        <name>cockpit</name>
+        <path>Aircraft/MiG-23MF/Models/CockpitMF.xml</path>
+        <offsets>
+            <pitch-deg>-3</pitch-deg>
+        </offsets>
+    </model>
+</PropertyList>
