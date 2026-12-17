@@ -6,7 +6,7 @@ A standalone **MiG-23MF** conversion for FlightGear, made from [xcvb85/MiG-23MLD
 * Standalone aircraft entry (separated from MiG-23MLD)
 * Tumansky R-29-300 engine configuration, MF empty weight, internal fuel, and G-limits
 * Sapfir-23E radar parameters and MF wing-sweep / aerodynamic settings
-* Custom Indian Air Force (IAF) and Polish Air Force liveries are included
+* Custom Indian Air Force and Polish Air Force liveries are included
 
 ## Roadmap
 * Creating liveries for all the 13 countries that operated MiG-23MF variant
